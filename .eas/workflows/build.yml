@@ -1,0 +1,12 @@
+name: Android build
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    type: build
+    params:
+      platform: android
