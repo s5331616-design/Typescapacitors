@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "أنواع المكثفات",
+    "slug": "typescapacitors",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "typescapacitors",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.typescapacitors.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1E3A8A"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "replace-with-your-eas-project-id"
+      }
+    }
+  }
+}
