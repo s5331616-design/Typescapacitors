@@ -1,0 +1,12 @@
+name: Build Android APK for testing
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  android_apk:
+    name: Build Android APK
+    type: build
+    params:
+      platform: android
+      profile: production
