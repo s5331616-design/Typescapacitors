@@ -1,0 +1,16 @@
+export const palette = {
+  paper: "#F5F3EC",
+  white: "#FFFFFF",
+  ink: "#172C38",
+  inkSoft: "#304753",
+  muted: "#718087",
+  teal: "#327A74",
+  tealDark: "#255E59",
+  tealPale: "#E4F0EB",
+  amber: "#C18B27",
+  amberPale: "#F7F0D9",
+  border: "#E4E5DE",
+  navy: "#152C37",
+  red: "#AF5350",
+  redPale: "#F8E9E5",
+};
