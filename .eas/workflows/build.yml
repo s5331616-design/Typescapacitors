@@ -8,6 +8,5 @@ on:
 jobs:
   build:
     type: build
-    params:
-      platform: android
-      profile: preview
+    platform: android
+    profile: preview
